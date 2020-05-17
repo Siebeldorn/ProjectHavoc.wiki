@@ -1,2 +1,2 @@
 Game Design:
-* [Features](/wiki/features)
+* [Features](doc:/features)
