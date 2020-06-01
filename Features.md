@@ -1,19 +1,19 @@
-# Features
+# Game Design Document
 
-Project Havoc 
+ 
 
-Spielwelt:
+## Spielwelt:
 
 Generell ist das Spiel im Weltraum angesiedelt, später sollen Planeten fahrten dazu kommen. 
 Arten:
 
 
-See/ Meer
-Canyon
-Untergrund
+* See/ Meer
+* Canyon
+* Untergrund
 
 
-Gegnertypen:
+## Gegnertypen:
 
 Mechanisch am anfang später Biologisch
 
