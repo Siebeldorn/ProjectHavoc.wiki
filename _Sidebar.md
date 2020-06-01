@@ -1,2 +1,2 @@
 Game Design:
-* [[GDD|GDD]]
+* [[Features|Features]]
