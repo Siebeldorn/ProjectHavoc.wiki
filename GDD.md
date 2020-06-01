@@ -18,5 +18,5 @@ Arten:
 Mechanisch am anfang später Biologisch
 
 
-Mechaniken:
+## Mechaniken:
 Einzelne Level als 3D play area.
